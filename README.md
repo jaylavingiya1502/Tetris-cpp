@@ -179,13 +179,6 @@ Future enhancements could include:
 
 ---
 
-## 📸 Gameplay
-
-<img width="500" alt="Gameplay Screenshot" src="images/gameplay.png">
-
-> Replace the image above with an actual screenshot from the game.
-
----
 
 ## 👨‍💻 Author
 
